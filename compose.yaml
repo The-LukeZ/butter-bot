@@ -1,0 +1,9 @@
+services:
+  butter-bot:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: butter-bot
+    restart: unless-stopped
+    env_file:
+      - .env
