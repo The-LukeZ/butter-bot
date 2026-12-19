@@ -1,3 +1,5 @@
+name: butter-bot
+
 services:
   butter-bot:
     build:
